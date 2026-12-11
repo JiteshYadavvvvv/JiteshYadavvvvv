@@ -100,7 +100,7 @@ const jittu = {
 ## GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JiteshYadavvvvv&theme=tokyonight&row=1&column=7&margin-w=14" alt="GitHub trophies" />
+  <img src="https://stable-github-profile-trophy.vercel.app/?username=JiteshYadavvvvv&theme=tokyonight&row=1&column=7&margin-w=14" alt="GitHub trophies" />
   <br/>
   <img src="https://github-readme-stats-seven-iota-51.vercel.app/api/top-langs?username=JiteshYadavvvvv&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
